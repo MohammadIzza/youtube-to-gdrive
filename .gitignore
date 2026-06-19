@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.claude/
+*.mp4
+*.m4a
+*.part
